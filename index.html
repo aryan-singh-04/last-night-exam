@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Last Night Exam — Fast Revision & Question Papers</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <button type="button" class="brand" id="homeBrandBtn">
+                <span class="brand-badge">LNE</span>
+                <span>Last Night Exam</span>
+            </button>
+            <button type="button" class="nav-home-btn" id="navHomeBtn">Home</button>
+        </div>
+    </header>
+
+    <!-- Welcome Homepage -->
+    <section id="welcomeView" class="welcome-section">
+        <div class="container">
+            <div class="hero-card fade-in">
+                <span class="hero-pill">Exam Ready • Zero Login • Instant PDFs</span>
+                <h1>Last Night Exam Preparation Hub</h1>
+                <p>
+                    Exam se ek raat pehle ki smart taiyari ke liye previous year question papers,
+                    important questions, aur high-priority revision topics—seedha aapke subject ke hisaab se.
+                </p>
+            </div>
+
+            <!-- Quick Subject Search -->
+            <div class="quick-search-box fade-in">
+                <label for="quickSubjectSearch" class="quick-search-label">Quick Subject Search</label>
+                <input type="search" id="quickSubjectSearch" class="quick-search-input"
+                    placeholder="Subject naam ya code likhein (e.g., Operating Systems, DBMS, BIT-301)..." />
+                <div id="quickSearchResults" class="quick-search-results hidden"></div>
+            </div>
+
+            <h2 class="section-heading">Choose What You Need</h2>
+
+            <div class="main-sections-grid">
+                <article class="feature-card fade-in" data-section="questionPapers">
+                    <div class="icon-box">📄</div>
+                    <h3>Question Papers</h3>
+                    <p>
+                        Mid-Sem aur End-Sem ke previous year question papers download karein—Department se Subject tak
+                        step-by-step.
+                    </p>
+                    <span class="card-cta">Explore Papers →</span>
+                </article>
+
+                <article class="feature-card fade-in" data-section="importantTopics">
+                    <div class="icon-box">⚡</div>
+                    <h3>Important Questions &amp; Topics</h3>
+                    <p>
+                        Unit-wise important questions, key formulas, aur exam-focused last-minute revision notes PDFs.
+                    </p>
+                    <span class="card-cta">Explore Important Topics →</span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step-by-Step Explorer View -->
+    <main id="explorerView" class="explorer-section hidden">
+        <div class="container">
+            <div class="explorer-topbar">
+                <button type="button" id="backBtn" class="btn-back">← Back</button>
+                <nav id="breadcrumb" class="breadcrumb" aria-label="Breadcrumb"></nav>
+            </div>
+
+            <div class="step-header fade-in">
+                <span id="stepBadge" class="step-badge">Step 1 of 5</span>
+                <h2 id="stepTitle">Select Department</h2>
+                <p id="stepSubtitle">Apna department chunein aage badhne ke liye.</p>
+            </div>
+
+            <div id="cardsGrid" class="cards-grid"></div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Last Night Exam • Built for quick, distraction-free student revision.</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
